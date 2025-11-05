@@ -1,0 +1,5 @@
+azure-functions
+openai
+azure-search-documents
+azure-core
+requests
